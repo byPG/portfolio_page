@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#100914">
+    <title>Animated banners | byPG.dev</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="page">
+        <header class="page-header">
+            <h1>Animated banners<span aria-hidden="true">.</span></h1>
+            <a href="/">← Back to portfolio</a>
+        </header>
+
+        <!-- Keep this file and styles.css beside the MagicKrakow, Mixed and Siup folders. -->
+        <!-- Uncomment the iframe inside a slot and check its src to display your banner. -->
+        <!-- To add another banner, copy its div and change the size class, label and iframe attributes. -->
+
+        <div class="campaigns">
+            <section class="campaign" aria-labelledby="krakow-title">
+                <h2 id="krakow-title">Kraków</h2>
+                <div class="mosaic-frame">
+                    <div class="mosaic">
+                        <div class="banner banner--160x600" data-label="160 × 600">
+                            <iframe src="bannershtml/MagicKrakow/160x600/index.html" title="160 × 600" width="160" height="600" loading="lazy" scrolling="no"></iframe>
+                        </div>
+
+                        <div class="banner banner--300x600" data-label="300 × 600">
+                            <iframe src="bannershtml/MagicKrakow/300x600/index.html" title="300 × 600" width="300" height="600" loading="lazy" scrolling="no"></iframe>
+                        </div>
+
+                        <div class="banner banner--300x250" data-label="300 × 250">
+                            <iframe src="bannershtml/MagicKrakow/300x250/index.html" title="300 × 250" width="300" height="250" loading="lazy" scrolling="no"></iframe>
+                        </div>
+
+                        <div class="banner banner--320x480" data-label="320 × 480">
+                            <iframe src="bannershtml/MagicKrakow/320x480/index.html" title="320 × 480" width="320" height="480" loading="lazy" scrolling="no"></iframe>
+                        </div>
+
+                        <div class="banner banner--728x90" data-label="728 × 90">
+                            <iframe src="bannershtml/MagicKrakow/728x90/index.html" title="728 × 90" width="728" height="90" loading="lazy" scrolling="no"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="campaign" aria-labelledby="siup-title">
+                <h2 id="siup-title">SIUP!</h2>
+                <div class="mosaic-frame">
+                    <div class="mosaic">        
+                        <div class="banner banner--160x600" data-label="160 × 600">
+                            <iframe src="bannershtml/Siup/160x600%20ok/index.html" title="160 × 600" width="160" height="600" loading="lazy" scrolling="no"></iframe>
+                        </div>
+
+                        <div class="banner banner--300x600" data-label="300 × 600">
+                            <iframe src="bannershtml/Siup/300x600%20ok/index.html" title="300 × 600" width="300" height="600" loading="lazy" scrolling="no"></iframe>
+                        </div>
+
+                        <div class="banner banner--300x250" data-label="300 × 250">
+                            <iframe src="bannershtml/Siup/300x250%20ok/index.html" title="300 × 250" width="300" height="250" loading="lazy" scrolling="no"></iframe>
+                        </div>
+
+                        <!-- Future formats. Remove hidden and uncomment the iframe when each banner is ready. -->
+                        <div class="banner banner--320x50" data-label="320 × 50" hidden>
+                            <!-- <iframe src="bannershtml/Siup/320x50/index.html" title="320 × 50" width="320" height="50" loading="lazy" scrolling="no"></iframe> -->
+                        </div>
+
+                        <div class="banner banner--320x480" data-label="320 × 480" hidden>
+                            <!-- <iframe src="bannershtml/Siup/320x480/index.html" title="320 × 480" width="320" height="480" loading="lazy" scrolling="no"></iframe> -->
+                        </div>
+
+                        <div class="banner banner--468x60" data-label="468 × 60" hidden>
+                            <!-- <iframe src="bannershtml/Siup/468x60/index.html" title="468 × 60" width="468" height="60" loading="lazy" scrolling="no"></iframe> -->
+                        </div>
+
+                        <div class="banner banner--728x90" data-label="728 × 90" hidden>
+                            <!-- <iframe src="bannershtml/Siup/728x90/index.html" title="728 × 90" width="728" height="90" loading="lazy" scrolling="no"></iframe> -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section class="campaign campaign--mixed" aria-labelledby="mixed-title">
+            <h2 id="mixed-title">Mixed</h2>
+            <div class="mosaic-frame">
+                <div class="mosaic mosaic--mixed">
+                    <div class="banner banner--750x200" data-label="Bicycle · 750 × 200">
+                        <iframe src="bannershtml/Mixed/Bicycle_750x200/index.html" title="Bicycle · 750 × 200" width="750" height="200" loading="lazy" scrolling="no"></iframe>
+                    </div>
+
+                    <div class="banner banner--980x250" data-label="Headphones · 980 × 250">
+                        <iframe src="bannershtml/Mixed/Headphones_980x250/index.html" title="Headphones · 980 × 250" width="980" height="250" loading="lazy" scrolling="no"></iframe>
+                    </div>
+
+                    <div class="banner banner--300x600" data-label="Lamps · 300 × 600">
+                        <iframe src="bannershtml/Mixed/Lamps_300x600/index.html" title="Lamps · 300 × 600" width="300" height="600" loading="lazy" scrolling="no"></iframe>
+                    </div>
+
+                    <div class="banner banner--300x600" data-label="Matcha · 300 × 600">
+                        <iframe src="bannershtml/Mixed/Matcha_300x600/index.html" title="Matcha · 300 × 600" width="300" height="600" loading="lazy" scrolling="no"></iframe>
+                    </div>
+
+                    <div class="banner banner--300x250" data-label="Air purifier · 300 × 250">
+                        <iframe src="bannershtml/Mixed/AirPurifier_300x250/index.html" title="Air purifier · 300 × 250" width="300" height="250" loading="lazy" scrolling="no"></iframe>
+                    </div>
+
+                    <div class="banner banner--300x250" data-label="Jewellery · 300 × 250">
+                        <iframe src="bannershtml/Mixed/Jewellery_300x250/index.html" title="Jewellery · 300 × 250" width="300" height="250" loading="lazy" scrolling="no"></iframe>
+                    </div>
+
+                    <div class="banner banner--728x90" data-label="Shoes · 728 × 90">
+                        <iframe src="bannershtml/Mixed/Shoes_728x90/index.html" title="Shoes · 728 × 90" width="728" height="90" loading="lazy" scrolling="no"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
