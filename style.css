@@ -481,25 +481,7 @@ button {
 .contact-content .button {
   margin-top: 2.8rem;
 }
-.contact-note {
-  flex-shrink: 0;
-  font-family: cursive;
-  font-size: 3.3rem;
-  font-style: italic;
-  line-height: 1.2;
-  color: var(--color-muted);
-  opacity: 0.65;
-  transform: rotate(-12deg);
-  text-align: center;
-}
-.contact-note::after {
-  content: "";
-  display: block;
-  width: 7rem;
-  height: 0.2rem;
-  background: var(--color-accent);
-  margin: 1.5rem auto 0;
-}
+
 .site-footer {
   display: flex;
   align-items: center;
@@ -621,9 +603,6 @@ button {
     border-left: 0;
     border-top: 0.1rem solid var(--color-divider);
     padding-top: 2.4rem;
-  }
-  .contact-note {
-    font-size: 2.6rem;
   }
 }
 
@@ -758,9 +737,7 @@ button {
   .contact-content h2 + p {
     font-size: 1.8rem;
   }
-  .contact-note {
-    display: none;
-  }
+
   .site-footer {
     gap: 2rem;
     padding-block: 3rem;
