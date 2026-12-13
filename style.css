@@ -90,6 +90,17 @@ button {
   color: var(--color-accent);
 }
 
+.project-note {
+  font-size: 1.4rem;
+  color: var(--color-accent);
+  display: block;
+  margin-top: 0.5rem;
+  font-weight: 600;
+  font-style: italic;
+  text-decoration: underline;
+  letter-spacing: 0.08rem;
+}
+
 /* 2. Header and navigation */
 .site-header {
   min-height: 12rem;
